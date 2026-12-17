@@ -6,6 +6,7 @@ import { HalalTips } from "../pages/HalalTips";
 import { TurkishResources } from "../pages/TurkishResources";
 import { RecipeDetail } from "../pages/RecipeDetail";
 import { RecipePrint } from "../pages/RecipePrint";
+import { Favorites } from "../pages/Favorites";
 
 export const pages = [{
   title : 'Home',
@@ -42,6 +43,20 @@ export const pages = [{
       wrapWithLayout : true,
       meta : {
         description: "Derek Antrican's hobbies",
+        meta: {
+          property: {
+            //Todo: og:image
+          }
+        }
+      },
+    },
+    {
+      title : 'Shows, Movies & Books',
+      path : '/about/favorites',
+      element : <Favorites/>,
+      wrapWithLayout : true,
+      meta : {
+        description: "Derek Antrican's favorite shows, movies, and books",
         meta: {
           property: {
             //Todo: og:image
