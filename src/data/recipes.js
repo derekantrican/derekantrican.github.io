@@ -865,7 +865,7 @@ export const recipes = [{
 {
   name: "Ultra-Satisfying Chicken Noodle Soup",
   description: "A hearty, from-scratch chicken noodle soup built on a simple mirepoix and simmered chicken thighs.",
-  image: null,
+  image: "/images/recipes/chicken-noodle-soup.jpg",
   prepTime: "15 min",
   cookTime: "30 min",
   totalTime: "45 min",
@@ -978,7 +978,7 @@ export const recipes = [{
 {
   name: "Dairy Free Lasagna",
   description: "A classic beef lasagna layered with a mushroom-spinach filling and dairy-free ricotta, so it works for anyone avoiding dairy.",
-  image: null,
+  image: "/images/recipes/dairy-free-lasagna.jpg",
   prepTime: "20 min",
   cookTime: "45 min",
   totalTime: "1 hr 5 min",
@@ -1012,7 +1012,7 @@ export const recipes = [{
 {
   name: "Turkish Kofta & Potato in the Oven",
   description: "Turkish meatballs baked in a tray with potato, tomato, and green pepper slices under a simple tomato sauce.",
-  image: null,
+  image: "/images/recipes/kofta-and-potato.jpg",
   prepTime: "30 min",
   cookTime: "1 hr",
   totalTime: "1 hr 30 min",
@@ -1057,7 +1057,7 @@ export const recipes = [{
 {
   name: "Classic Rack of Lamb",
   description: "A herb-and-garlic marinated rack of lamb, seared in a hot oven and then finished low for a perfectly pink center.",
-  image: null,
+  image: "/images/recipes/rack-of-lamb.jpg",
   prepTime: "10 min",
   cookTime: "25 min",
   totalTime: "2 hr 5 min",
@@ -1090,7 +1090,7 @@ export const recipes = [{
 {
   name: "Southern Beef Hash",
   description: "A skillet hash of crispy potatoes, onion, celery, and shredded leftover roast beef, finished with a quick pan-drippings gravy.",
-  image: null,
+  image: "/images/recipes/beef-hash.jpg",
   prepTime: "5 min",
   cookTime: "20 min",
   totalTime: "25 min",
@@ -1121,7 +1121,7 @@ export const recipes = [{
 {
   name: "One Pot Creamy Pesto Chicken Pasta",
   description: "Chicken and penne cooked together in one skillet, then stirred into a creamy pesto sauce with cream cheese and Parmesan.",
-  image: null,
+  image: "/images/recipes/pesto-chicken-pasta.jpg",
   prepTime: "5 min",
   cookTime: "20 min",
   totalTime: "25 min",
@@ -1159,7 +1159,7 @@ export const recipes = [{
 {
   name: "Chicken Parmesan",
   description: "Parmesan-and-panko crusted chicken breasts, browned in a skillet, then baked under marinara and melted mozzarella.",
-  image: null,
+  image: "/images/recipes/chicken-parmesan.jpg",
   prepTime: "15 min",
   cookTime: "35 min",
   totalTime: "50 min",
@@ -1201,7 +1201,7 @@ export const recipes = [{
 {
   name: "Honey Butter Chicken",
   description: "Bite-size chicken thighs seared in one skillet and tossed in a sticky honey butter garlic sauce — dinner in 15 minutes.",
-  image: null,
+  image: "/images/recipes/honey-butter-chicken.jpg",
   prepTime: "5 min",
   cookTime: "10 min",
   totalTime: "15 min",
@@ -1231,7 +1231,7 @@ export const recipes = [{
 {
   name: "Slow Cooker Chicken Enchilada Casserole",
   description: "A one-pot casserole: chicken cooks all day in red enchilada sauce, then tortilla strips, cheese, and olives are stirred in and melted on top.",
-  image: null,
+  image: "/images/recipes/chicken-enchilada-casserole.jpg",
   prepTime: "5 min",
   cookTime: "8 hr 40 min",
   totalTime: "8 hr 45 min",
@@ -1264,7 +1264,7 @@ export const recipes = [{
 {
   name: "Lobster Tails with Garlic Lemon Butter",
   description: "Butterflied lobster tails brushed with a garlic, lemon, and herb marinade, broiled until tender, and served with warm garlic lemon butter.",
-  image: null,
+  image: "/images/recipes/lobster-tails.jpg",
   prepTime: "15 min",
   cookTime: "15 min",
   totalTime: "30 min",
@@ -1299,7 +1299,7 @@ export const recipes = [{
 {
   name: "Turkish Lentil Meatballs (Mercimek Köftesi)",
   description: "Naturally vegan Turkish lentil and bulgur \"meatballs\" seasoned with tomato and pepper paste, cumin, and lots of fresh herbs — a home-kitchen meze favorite.",
-  image: null,
+  image: "/images/recipes/lentil-meatballs.jpg",
   prepTime: "40 min",
   cookTime: "35 min",
   totalTime: "1 hr 15 min",
@@ -1337,7 +1337,7 @@ export const recipes = [{
 {
   name: "Turkish Bulgur Salad (Kısır)",
   description: "A bright Turkish bulgur salad coated in a tomato and red pepper paste, tossed with fresh vegetables and herbs, and dressed with lemon and pomegranate molasses.",
-  image: null,
+  image: "/images/recipes/kisir.jpg",
   prepTime: "15 min",
   cookTime: "20 min",
   totalTime: "45 min",
@@ -1386,7 +1386,7 @@ export const recipes = [{
 {
   name: "Clementine Avocado Salad with Honey Poppyseed Dressing",
   description: "A seasonal spinach salad with sliced clementines, avocado, candied pecans, and pomegranate, tossed in a gingery honey poppyseed dressing.",
-  image: null,
+  image: "/images/recipes/clementine-avocado-salad.jpg",
   prepTime: "30 min",
   cookTime: "0 min",
   totalTime: "30 min",
@@ -1423,7 +1423,7 @@ export const recipes = [{
 {
   name: "Street Corn Pasta Salad",
   description: "A vegetarian pasta salad with grilled, spiced street corn, red bell pepper, avocado, and goat cheese, all tossed in a bright cilantro-cashew pesto.",
-  image: null,
+  image: "/images/recipes/street-corn-pasta-salad.jpg",
   prepTime: "15 min",
   cookTime: "30 min",
   totalTime: "45 min",
@@ -1474,7 +1474,7 @@ export const recipes = [{
 {
   name: "Cranberry Pear Stuffing",
   description: "A holiday stuffing of seasoned bread cubes with dried cranberries, ripe pears, pecans, celery, and plenty of parsley and poultry seasoning.",
-  image: null,
+  image: "/images/recipes/cranberry-pear-stuffing.jpg",
   prepTime: "15 min",
   cookTime: "1 hr",
   totalTime: "1 hr 15 min",
@@ -1505,7 +1505,7 @@ export const recipes = [{
 {
   name: "Dairy-Free Coleslaw",
   description: "A classic creamy, crisp coleslaw that happens to be dairy-free — great as a cookout side or piled on tacos.",
-  image: null,
+  image: "/images/recipes/dairy-free-coleslaw.jpg",
   prepTime: "20 min",
   cookTime: "0 min",
   totalTime: "20 min",
@@ -1538,7 +1538,7 @@ export const recipes = [{
 {
   name: "Pecan Sweet Potato Casserole",
   description: "Creamy whipped sweet potatoes lightly sweetened with maple syrup, baked under a buttery pecan, cinnamon, and rosemary topping — no marshmallows needed.",
-  image: null,
+  image: "/images/recipes/sweet-potato-casserole.jpg",
   prepTime: "20 min",
   cookTime: "1 hr 30 min",
   totalTime: "1 hr 50 min",
@@ -1577,7 +1577,7 @@ export const recipes = [{
 {
   name: "Oven Roasted Vegetables",
   description: "A sheet-pan mix of bell peppers, zucchini, sweet potato, red onion, and broccoli, roasted hot with olive oil, Dijon, and Italian seasoning until crispy at the edges.",
-  image: null,
+  image: "/images/recipes/oven-roasted-vegetables.jpg",
   prepTime: "20 min",
   cookTime: "25 min",
   totalTime: "45 min",
@@ -1611,7 +1611,7 @@ export const recipes = [{
 {
   name: "Healthier Vegan Fudge",
   description: "A five-ingredient, no-bake fudge made from almond butter, coconut oil, cacao, and maple syrup — no refined sugar or butter, and it stirs together in minutes.",
-  image: null,
+  image: "/images/recipes/vegan-fudge.jpg",
   prepTime: "5 min",
   cookTime: "0 min",
   totalTime: "1 hr 5 min",
@@ -1639,7 +1639,7 @@ export const recipes = [{
 {
   name: "Tres Leches Cake",
   description: "A light sponge cake soaked in a sweet blend of three milks, then topped with fresh whipped cream and a dusting of cinnamon.",
-  image: null,
+  image: "/images/recipes/tres-leches-cake.jpg",
   prepTime: "1 hr 30 min",
   cookTime: "40 min",
   totalTime: "2 hr 10 min",
@@ -1682,7 +1682,7 @@ export const recipes = [{
 {
   name: "Chocolate-Coated Caramel Honeycomb with Salted Peanuts",
   description: "Crunchy homemade honeycomb candy — caramel puffed up with baking soda — coated in melted chocolate and sprinkled with salted peanuts.",
-  image: null,
+  image: "/images/recipes/chocolate-honeycomb.jpg",
   prepTime: "0 min",
   cookTime: "30 min",
   totalTime: "30 min",
@@ -1712,7 +1712,7 @@ export const recipes = [{
 {
   name: "Oatmeal Cake",
   description: "An old-fashioned, moist oatmeal snack cake with brown sugar and cinnamon, finished under the broiler with a bubbly coconut-brown sugar topping.",
-  image: null,
+  image: "/images/recipes/oatmeal-cake.jpg",
   prepTime: "15 min",
   cookTime: "50 min",
   totalTime: "1 hr 5 min",
@@ -1750,7 +1750,7 @@ export const recipes = [{
 {
   name: "Best Sugar Cookies",
   description: "Soft cut-out sugar cookies with a hint of almond that hold their shape in the oven — and the dough doesn't need to be chilled.",
-  image: null,
+  image: "/images/recipes/sugar-cookies.jpg",
   prepTime: "30 min",
   cookTime: "8 min",
   totalTime: "38 min",
@@ -1784,7 +1784,7 @@ export const recipes = [{
 {
   name: "Salted-Butter Oatmeal Chocolate Chip Cookies",
   description: "Big, chewy oatmeal cookies made with salted butter, a little whole wheat flour, and chopped semisweet chocolate.",
-  image: null,
+  image: "/images/recipes/oatmeal-chocolate-chip-cookies.jpg",
   prepTime: "30 min",
   cookTime: "35 min",
   totalTime: "1 hr 5 min",
@@ -1820,7 +1820,7 @@ export const recipes = [{
 {
   name: "Easy Carrot Cake",
   description: "A moist, two-layer carrot cake with pecans and raisins, finished with a light, whipped cream cheese frosting.",
-  image: null,
+  image: "/images/recipes/carrot-cake.jpg",
   prepTime: "20 min",
   cookTime: "45 min",
   totalTime: "1 hr 5 min",
